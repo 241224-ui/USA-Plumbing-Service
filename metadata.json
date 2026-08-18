@@ -1,0 +1,6 @@
+{
+  "name": "USA Plumbing Service - 24/7 Rancho Cucamonga Plumbers",
+  "description": "Premium 24/7 plumbing service in Rancho Cucamonga, CA. Emergency repairs, drain cleaning, water heaters, and pipe services with reliable local trust.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

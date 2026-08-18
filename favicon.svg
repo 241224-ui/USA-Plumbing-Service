@@ -1,0 +1,99 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Metallic Chrome Gradient -->
+    <linearGradient id="chromeMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="35%" stop-color="#cbd5e1" />
+      <stop offset="70%" stop-color="#64748b" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+
+    <!-- Modern Plumbing Orange Tool Gradient -->
+    <linearGradient id="toolOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8e3d" />
+      <stop offset="60%" stop-color="#F27D26" />
+      <stop offset="100%" stop-color="#d86510" />
+    </linearGradient>
+
+    <!-- Deep Water Blue Accent -->
+    <linearGradient id="waterBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+
+    <!-- Shield Background Gradient -->
+    <linearGradient id="shieldBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1527" />
+      <stop offset="100%" stop-color="#070b14" />
+    </linearGradient>
+  </defs>
+
+  <!-- Hexagonal / Shield Geometric Frame with Chrome Edge -->
+  <polygon
+    points="50,4 92,26 92,74 50,96 8,74 8,26"
+    fill="url(#shieldBg)"
+    stroke="url(#chromeMetal)"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner Geometric Shield Accent -->
+  <polygon
+    points="50,11 85,30 85,70 50,89 15,70 15,30"
+    fill="none"
+    stroke="#F27D26"
+    stroke-width="2"
+    stroke-opacity="0.6"
+  />
+
+  <!-- Chrome Pipe Intersection / Manifold Cross -->
+  <path
+    d="M 28 50 L 72 50"
+    stroke="url(#chromeMetal)"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 50 28 L 50 72"
+    stroke="url(#chromeMetal)"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+
+  <!-- Heavy-Duty Orange Tool Wrench Jaw & Handle Angle -->
+  <path
+    d="M 30 28 L 70 68"
+    stroke="url(#toolOrange)"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+  
+  <!-- Upper Adjustable Wrench Jaw Head -->
+  <path
+    d="M 22 20 C 22 13, 44 13, 48 20 L 41 32 L 24 27 Z"
+    fill="url(#toolOrange)"
+  />
+  <!-- Lower Hook Jaw Tooth with Chrome Detail -->
+  <rect
+    x="40"
+    y="18"
+    width="8"
+    height="12"
+    rx="2"
+    fill="url(#chromeMetal)"
+  />
+
+  <!-- Central Water Droplet with High-Gloss Glint -->
+  <path
+    d="M 50 36 C 50 36, 64 52, 64 61 C 64 69 57.7 74 50 74 C 42.3 74 36 69 36 61 C 36 52 50 36 50 36 Z"
+    fill="url(#waterBlue)"
+  />
+  <path
+    d="M 45 54 C 45 48, 50 43, 50 43 C 50 43, 47 51, 47 56 C 47 58, 46 60, 44 61 C 44.8 58.5 45 56 45 54 Z"
+    fill="#ffffff"
+    opacity="0.9"
+  />
+
+  <!-- USA Accent Dot -->
+  <circle cx="50" cy="83" r="3.5" fill="#F27D26" />
+</svg>
